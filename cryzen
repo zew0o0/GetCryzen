@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cryzen Exploit</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 40px;
+      text-shadow: 0 0 10px #00f0ff;
+      letter-spacing: 2px;
+    }
+
+    .download-btn {
+      background: #00f0ff;
+      color: #0b0b0b;
+      font-weight: 700;
+      padding: 18px 50px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 240, 255, 0.6);
+      transition: background 0.3s ease, transform 0.2s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .download-btn:hover {
+      background: #00c4d9;
+      transform: scale(1.1);
+      box-shadow: 0 8px 20px rgba(0, 196, 217, 0.8);
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .download-btn {
+        padding: 14px 40px;
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Cryzen Expoit</h1>
+  <a href="#" class="download-btn">Download</a>
+</body>
+</html>
